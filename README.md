@@ -66,6 +66,74 @@
   .price small { font-size: 18px; font-weight: 400; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
   .pricebox .bottom p { margin: 10px 0 16px; }
   .flash { animation: flash 1.2s ease 2; }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best Side Hustles You Can Start with Just a Phone in South Africa</title>
+<meta name="description" content="A clear, no-fluff starting plan for earning from your smartphone in South Africa. New Year price.">
+<style>
+  :root {
+    --green-dark: #0b3d2e;
+    --green-neon: #39ff14;
+    --yellow: #fff44f;
+    --ink: #10261c;
+    --paper: #f4faf6;
+    --line: #cfe3d6;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; margin: 0 0 12px; }
+  h1 { font-size: 32px; }
+  h2 { font-size: 24px; margin-top: 40px; }
+  h3 { font-size: 19px; margin-top: 22px; }
+  p { margin: 0 0 14px; }
+
+  .hero { background: var(--green-dark); color: #fff; padding: 44px 0 40px; border-bottom: 6px solid var(--yellow); }
+  .hero p { font-size: 19px; color: #dff5e6; }
+
+  .btn {
+    display: inline-block;
+    padding: 14px 26px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 18px;
+    text-decoration: none;
+    border: 3px solid var(--green-dark);
+    cursor: pointer;
+  }
+  .btn-green { background: var(--green-neon); color: #062015; }
+  .btn-yellow { background: var(--yellow); color: #062015; }
+  .btn:focus-visible { outline: 4px solid #000; outline-offset: 3px; }
+  .btn-block { display: block; text-align: center; }
+
+  .list { padding-left: 20px; margin: 0 0 14px; }
+  .list li { margin-bottom: 8px; }
+
+  .hustle { border-left: 5px solid var(--green-neon); padding: 2px 0 2px 14px; margin: 16px 0; background: #fff; }
+
+  .note { font-size: 15px; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+
+  /* Price box */
+  .pricebox { margin: 28px 0; border: 3px solid var(--green-dark); border-radius: 14px; overflow: hidden; background: #fff; text-align: center; }
+  .pricebox .top { background: var(--green-dark); color: #fff; padding: 12px 14px; }
+  .pricebox .top strong { color: var(--yellow); }
+  .pricebox .top small { display: block; color: #dff5e6; font-size: 14px; }
+  .pricebox .bottom { padding: 22px 16px 20px; }
+  .price { font-family: Georgia, serif; font-size: 46px; font-weight: 700; line-height: 1; margin: 0; }
+  .price small { font-size: 18px; font-weight: 400; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .pricebox .bottom p { margin: 10px 0 16px; }
+  .flash { animation: flash 1.2s ease 2; }
   @keyframes flash { 0%,100% { box-shadow: 0 0 0 0 rgba(57,255,20,0); } 50% { box-shadow: 0 0 0 10px rgba(57,255,20,.6); } }
   @media (prefers-reduced-motion: reduce) { .flash { animation: none; } html { scroll-behavior: auto; } }
 
@@ -128,13 +196,13 @@
   <!-- PRICE BOX -->
   <div class="pricebox" id="buy">
     <div class="top">
-      <strong>Black Friday launch price</strong>
-      <small>Offer ends Monday, 30 November. Price rises to $47 after launch.</small>
+      <strong>New Year price</strong>
+      <small>Offer ends Sunday, 10 January 2027. Price rises to $27 after.</small>
     </div>
     <div class="bottom">
-      <p class="price">$5.99 <small>(about R105)</small></p>
+      <p class="price">$11.99 <small>(about R212)</small></p>
       <p>Instant download after payment. Secure checkout by Gumroad.</p>
-      <a class="btn btn-yellow btn-block" href="https://cashjoy.gumroad.com/l/max_profits">Buy Now</a>
+      <a class="btn btn-yellow btn-block" href="https://cashjoy.gumroad.com/l/max_profits?wanted=true">Buy Now</a>
     </div>
   </div>
 
@@ -157,7 +225,7 @@
 
   <div class="upsell">
     <h3>Want everything in one place?</h3>
-    <a class="btn btn-green btn-block" href="https://cashjoy.gumroad.com/l/max_profits">Get the FULL ebook: $5.99 (about R105)</a>
+    <a class="btn btn-green btn-block" href="https://cashjoy.gumroad.com/l/max_profits?wanted=true">Get the FULL ebook: $11.99 (about R212)</a>
   </div>
 
 </main>
@@ -186,4 +254,3 @@
 
 </body>
 </html>
-
